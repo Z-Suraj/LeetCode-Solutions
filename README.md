@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Z-Suraj/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Z-Suraj/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Z-Suraj/LeetCode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/Z-Suraj/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
@@ -509,4 +510,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Z-Suraj/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Z-Suraj/LeetCode-Solutions/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
